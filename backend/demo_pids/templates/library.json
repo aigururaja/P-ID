@@ -1,0 +1,254 @@
+[
+  {
+    "id": 0,
+    "name": "Process Line",
+    "category": "line",
+    "template_file": "00_process_line.png",
+    "template_w": 60,
+    "template_h": 3,
+    "legend_y": [
+      29,
+      32
+    ]
+  },
+  {
+    "id": 1,
+    "name": "Instrument Air Line",
+    "category": "line",
+    "template_file": "01_instrument_air_line.png",
+    "template_w": 54,
+    "template_h": 13,
+    "legend_y": [
+      63,
+      76
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Instrument Electrical Line",
+    "category": "line",
+    "template_file": "02_instrument_electrical_line.png",
+    "template_w": 55,
+    "template_h": 3,
+    "legend_y": [
+      107,
+      110
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Reducer",
+    "category": "fitting",
+    "template_file": "03_reducer.png",
+    "template_w": 60,
+    "template_h": 21,
+    "legend_y": [
+      167,
+      188
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Spectacle Plate Open",
+    "category": "fitting",
+    "template_file": "04_spectacle_plate_open.png",
+    "template_w": 64,
+    "template_h": 41,
+    "legend_y": [
+      192,
+      233
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Spectacle Plate Closed",
+    "category": "fitting",
+    "template_file": "05_spectacle_plate_closed.png",
+    "template_w": 64,
+    "template_h": 42,
+    "legend_y": [
+      238,
+      280
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Gate Valve",
+    "category": "valve",
+    "template_file": "06_gate_valve.png",
+    "template_w": 39,
+    "template_h": 21,
+    "legend_y": [
+      291,
+      312
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Globe Valve",
+    "category": "valve",
+    "template_file": "07_globe_valve.png",
+    "template_w": 39,
+    "template_h": 21,
+    "legend_y": [
+      320,
+      341
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Check Valve",
+    "category": "valve",
+    "template_file": "08_check_valve.png",
+    "template_w": 39,
+    "template_h": 21,
+    "legend_y": [
+      345,
+      366
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Plug Valve",
+    "category": "valve",
+    "template_file": "09_plug_valve.png",
+    "template_w": 39,
+    "template_h": 20,
+    "legend_y": [
+      374,
+      394
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Ball Valve",
+    "category": "valve",
+    "template_file": "10_ball_valve.png",
+    "template_w": 39,
+    "template_h": 21,
+    "legend_y": [
+      401,
+      422
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Double Disc Gate Valve",
+    "category": "valve",
+    "template_file": "11_double_disc_gate_valve.png",
+    "template_w": 40,
+    "template_h": 20,
+    "legend_y": [
+      433,
+      453
+    ]
+  },
+  {
+    "id": 12,
+    "name": "Angle Valve",
+    "category": "valve",
+    "template_file": "12_angle_valve.png",
+    "template_w": 30,
+    "template_h": 30,
+    "legend_y": [
+      458,
+      488
+    ]
+  },
+  {
+    "id": 13,
+    "name": "Pressure Relief Valve",
+    "category": "valve",
+    "template_file": "13_pressure_relief_valve.png",
+    "template_w": 37,
+    "template_h": 59,
+    "legend_y": [
+      494,
+      553
+    ]
+  },
+  {
+    "id": 14,
+    "name": "Vacuum Relief Valve",
+    "category": "valve",
+    "template_file": "14_vacuum_relief_valve.png",
+    "template_w": 35,
+    "template_h": 59,
+    "legend_y": [
+      556,
+      615
+    ]
+  },
+  {
+    "id": 15,
+    "name": "Motor Operated Valve",
+    "category": "valve",
+    "template_file": "15_motor_operated_valve.png",
+    "template_w": 39,
+    "template_h": 58,
+    "legend_y": [
+      619,
+      677
+    ]
+  },
+  {
+    "id": 16,
+    "name": "Piston Operated Valve",
+    "category": "valve",
+    "template_file": "16_piston_operated_valve.png",
+    "template_w": 39,
+    "template_h": 46,
+    "legend_y": [
+      690,
+      736
+    ]
+  },
+  {
+    "id": 17,
+    "name": "Control Valve",
+    "category": "valve",
+    "template_file": "17_control_valve.png",
+    "template_w": 39,
+    "template_h": 47,
+    "legend_y": [
+      741,
+      788
+    ]
+  },
+  {
+    "id": 18,
+    "name": "Ball Type Control Valve",
+    "category": "valve",
+    "template_file": "18_ball_type_control_valve.png",
+    "template_w": 39,
+    "template_h": 58,
+    "legend_y": [
+      797,
+      855
+    ]
+  },
+  {
+    "id": 19,
+    "name": "Solenoid Valve",
+    "category": "valve",
+    "template_file": "19_solenoid_valve.png",
+    "template_w": 26,
+    "template_h": 43,
+    "legend_y": [
+      861,
+      904
+    ]
+  },
+  {
+    "id": 20,
+    "name": "Valve Normally Closed",
+    "category": "valve",
+    "template_file": "20_valve_normally_closed.png",
+    "template_w": 39,
+    "template_h": 20,
+    "legend_y": [
+      922,
+      942
+    ]
+  }
+]

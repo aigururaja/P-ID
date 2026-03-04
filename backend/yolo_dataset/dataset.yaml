@@ -1,0 +1,12 @@
+path: C:\dev\pid_digitization\backend\yolo_dataset
+train: images/train
+val: images/val
+
+nc: 6
+names:
+  0: valve
+  1: instrument
+  2: equipment
+  3: text
+  4: control_logic
+  5: note
